@@ -29,7 +29,7 @@ programa
                     } senao{
                       escreva("\n o resultado é menor que 50")
                     }
-                    pare
+                    pare// parar a repetição
 
                 caso 2:
                     para(contador = 1; contador <= 5; contador++)
@@ -39,7 +39,7 @@ programa
                     pare
 
                 caso 3:
-                    escreva("Sistema finalizado")
+                    escreva("Sistema finalizado com sucesso!")
                     pare
 
                 caso contrario:
